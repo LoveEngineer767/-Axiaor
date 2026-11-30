@@ -5,7 +5,7 @@
   "rewrites": [
     {
       "source": "/",
-      "destination": "/demo_v2.html"
+      "destination": "/demo_v4.html"
     }
   ]
 }
